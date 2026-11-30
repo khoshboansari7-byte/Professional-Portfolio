@@ -136,7 +136,7 @@
       <div class="mx-auto max-w-6xl px-4 sm:px-6 py-20 sm:py-24">
         <p class="section-kicker">01 · Projects</p>
         <h2 class="section-title">Featured Projects</h2>
-        <p class="mt-3 max-w-2xl text-muted">My final-year project at Universiti Geomatika Malaysia (2026 – 2027).</p>
+        <p class="mt-3 max-w-2xl text-muted">My final-year project at Universiti Geomatika Malaysia (2026 – 2027), plus a cryptography app I built along the way.</p>
 
         <div class="mt-12">
           <article class="project-card md:flex-row">
@@ -162,6 +162,31 @@
               <div class="mt-auto pt-6 flex flex-col sm:flex-row gap-3">
                 <a href="https://github.com/khoshboansari7-byte" target="_blank" rel="noopener noreferrer" class="card-btn">View on GitHub ↗</a>
                 <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="card-btn card-btn-accent">Read in my CV ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card md:flex-row mt-8">
+            <div class="project-thumb md:w-72 md:h-auto md:flex-col md:items-start md:justify-between md:border-b-0 md:border-r border-line from-emerald-500/30 to-cyan-500/20">
+              <span class="font-mono text-sm text-ink/80">~/affine-cipher-app</span>
+              <span class="text-5xl" aria-hidden="true">🔑</span>
+            </div>
+            <div class="flex flex-col flex-1 p-6 sm:p-8">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="pill">Desktop App</span>
+                <span class="pill">Solo</span>
+              </div>
+              <h3 class="mt-4 text-xl sm:text-2xl font-semibold">Affine Cipher Encryption &amp; Decryption App</h3>
+              <ul class="mt-4 space-y-2 text-muted text-sm leading-relaxed list-disc pl-5">
+                <li>Built a dark-mode desktop app in Python with CustomTkinter that encrypts and decrypts text side by side using the affine cipher <span class="font-mono">E(x) = (a·x + b) mod m</span>.</li>
+                <li>Extended the classic 26-letter cipher to a custom 73-character alphabet (upper and lower case, digits, punctuation and space), with the decryption key computed as the modular inverse of <span class="font-mono">a</span>.</li>
+                <li>Added input validation that names the exact unsupported characters, a key check that rejects non-invertible keys, and icon buttons with a one-click reset.</li>
+              </ul>
+              <ul class="mt-5 flex flex-wrap gap-2" aria-label="Tech stack">
+                <li class="pill">Python</li><li class="pill">CustomTkinter</li><li class="pill">Pillow</li><li class="pill">Classical cryptography</li><li class="pill">Modular arithmetic</li>
+              </ul>
+              <div class="mt-auto pt-6 flex flex-col sm:flex-row gap-3">
+                <a href="https://github.com/khoshboansari7-byte" target="_blank" rel="noopener noreferrer" class="card-btn">View on GitHub ↗</a>
               </div>
             </div>
           </article>
